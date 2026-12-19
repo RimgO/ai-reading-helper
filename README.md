@@ -71,6 +71,9 @@ public/
 
 ## クレジットとライセンス
 
+このリポジトリのうち、新しく書いた部分(`src/main.ts`, `src/store.ts`, `src/explain/`, `public/sw.js`, `index.html` など)は
+MIT ライセンス(`LICENSE`)です。下記の ndlocr-lite-wasm 由来のOCR実装は MIT ではなく **CC BY 4.0** のままです。
+
 - OCRの実装(`src/engine`, `src/parser`, `src/reading-order`, `src/config`, `src/storage`, `src/worker`)は
   [ndlocr-lite-wasm](https://github.com/tamoco-mocomoco/ndlocr-lite-wasm)(CC BY 4.0)を基にしています。
   変更点: ONNX Runtime Web の読み込みを WASM 専用ビルドに変更。
