@@ -1,0 +1,22 @@
+{
+  "name": "ai-reading-helper",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "models": "node scripts/fetch-models.mjs",
+    "predev": "npm run models",
+    "prebuild": "npm run models",
+    "dev": "vite --host",
+    "build": "tsc && vite build",
+    "preview": "vite preview --host"
+  },
+  "dependencies": {
+    "idb-keyval": "^6.2.1",
+    "onnxruntime-web": "^1.21.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "vite": "^6.0.0"
+  }
+}
