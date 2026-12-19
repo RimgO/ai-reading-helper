@@ -203,7 +203,7 @@ function renderRead(): void {
         h("ol", { class: "steps" },
           h("li", null, "カメラを本に向け、文字がはっきり見える距離に合わせる"),
           h("li", null, "分からない所を指でなぞって囲む(触れた瞬間に映像が止まります)"),
-          h("li", null, "「わからない」を押すと、言い換え・用語・図解が出る"),
+          h("li", null, "「AIで読む」を押すと、言い換え・用語・図解が出る"),
         ),
       ),
     );
@@ -226,7 +226,7 @@ function buildLive(): HTMLElement {
   const stage = h("div", { class: "live" }, frame, msg);
   const info = h("div", { class: "info" });
   const redo = h("button", { class: "btn small", onclick: () => unfreeze() }, "やり直す");
-  const ask = h("button", { class: "btn primary", onclick: () => read() }, "わからない");
+  const ask = h("button", { class: "btn primary", onclick: () => read() }, "AIで読む");
   const torch = h("button", { class: "icon-btn", "aria-label": "ライト", hidden: true }, "☀");
 
   let vw = 0, vh = 0, frozen = false, working = false;
@@ -435,7 +435,7 @@ function buildPage(p: Page): HTMLElement {
   svg.append(boxEl, ...handles);
 
   const info = h("div", { class: "info" });
-  const ask = h("button", { class: "btn primary", onclick: openSheetFromPage }, "わからない");
+  const ask = h("button", { class: "btn primary", onclick: openSheetFromPage }, "AIで読む");
 
   function paint(): void {
     lineEls.forEach((el, i) => {
